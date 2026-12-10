@@ -1,15 +1,20 @@
 body {
-  background-color: forestgreen;
+  background-color: #526654;
   font-family: "Fira Code", Consolas, Monaco, "Courier New", monospace;
   margin: 0; 
-  padding: 40px;
+  padding: 48px 10%;
   font-size: 16px; 
+  line-height: 1.6;
 }
 
+header {
+  border-bottom: 2px solid#ffe4e8;
+    margin-bottom: 32px;
+  padding-bottom: 16px;
+}
 
 h1{
   margin-top: 0;
-  margin-bottom: 16px;
   color: white; 
   font-size: 32px;
 }
